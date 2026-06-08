@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Inventory Management and AI Forecasting System",
+  "description": "Multi-division inventory tracking and AI demand forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
